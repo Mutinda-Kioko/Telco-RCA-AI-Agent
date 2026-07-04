@@ -1,0 +1,10 @@
+fastapi
+openai
+pydantic
+pandas
+datasets
+requests
+httpx
+numpy
+python-dateutil
+uvicorn

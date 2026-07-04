@@ -1,0 +1,52 @@
+{
+  "dataset": "phase2_test",
+  "phase": 2,
+  "generated_at": "2026-05-08T15:21:29.759096",
+  "note": "exact_accuracy is null when no labels/ground_truth are available",
+  "summaries": [
+    {
+      "agent": "topology_agent",
+      "total": 100,
+      "labeled": 0,
+      "exact_accuracy": null,
+      "correct": null,
+      "answered": 0,
+      "answer_coverage": 0.0,
+      "format_valid": 0,
+      "format_valid_rate": 0.0
+    },
+    {
+      "agent": "path_graph_agent",
+      "total": 100,
+      "labeled": 0,
+      "exact_accuracy": null,
+      "correct": null,
+      "answered": 0,
+      "answer_coverage": 0.0,
+      "format_valid": 0,
+      "format_valid_rate": 0.0
+    },
+    {
+      "agent": "hybrid_agent",
+      "total": 100,
+      "labeled": 0,
+      "exact_accuracy": null,
+      "correct": null,
+      "answered": 0,
+      "answer_coverage": 0.0,
+      "format_valid": 0,
+      "format_valid_rate": 0.0
+    },
+    {
+      "agent": "casebook_agent",
+      "total": 100,
+      "labeled": 0,
+      "exact_accuracy": null,
+      "correct": null,
+      "answered": 0,
+      "answer_coverage": 0.0,
+      "format_valid": 0,
+      "format_valid_rate": 0.0
+    }
+  ]
+}

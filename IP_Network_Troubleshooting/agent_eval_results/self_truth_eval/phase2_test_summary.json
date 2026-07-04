@@ -1,0 +1,30 @@
+{
+  "dataset": "phase2_test",
+  "phase": 2,
+  "generated_at": "2026-05-13T20:04:51.066608",
+  "note": "exact_accuracy is null when no labels/ground_truth are available",
+  "summaries": [
+    {
+      "agent": "hybrid_agent",
+      "total": 100,
+      "labeled": 100,
+      "exact_accuracy": 0.08,
+      "correct": 8,
+      "answered": 8,
+      "answer_coverage": 0.08,
+      "format_valid": 8,
+      "format_valid_rate": 0.08
+    },
+    {
+      "agent": "path_graph_agent",
+      "total": 100,
+      "labeled": 100,
+      "exact_accuracy": 0.08,
+      "correct": 8,
+      "answered": 8,
+      "answer_coverage": 0.08,
+      "format_valid": 8,
+      "format_valid_rate": 0.08
+    }
+  ]
+}

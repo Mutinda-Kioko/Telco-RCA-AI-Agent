@@ -1,0 +1,40 @@
+{
+  "agent": "hybrid_agent",
+  "total": 3,
+  "labeled": 3,
+  "exact_accuracy": 0.0,
+  "correct": 0,
+  "answered": 0,
+  "answer_coverage": 0.0,
+  "format_valid": 0,
+  "format_valid_rate": 0.0,
+  "rows": [
+    {
+      "scenario_id": "example-1",
+      "question_id": "1",
+      "prediction": "",
+      "ground_truth": "Beta-Node-02(GE1/0/1)->Beta-Axis-01(GE1/0/2)\nBeta-Node-02(GE1/0/2)->Beta-Axis-02(GE1/0/2)\nBeta-Node-02(GE1/0/3)->Beta-Node-01(GE1/0/3)\nBeta-Node-02(GE1/0/4)->Beta-Node-01(GE1/0/4)",
+      "correct": false,
+      "format_valid": false,
+      "error": null
+    },
+    {
+      "scenario_id": "example-2",
+      "question_id": "2",
+      "prediction": "",
+      "ground_truth": "Delta-Node-01->Delta-Axis-02->Delta-Node-03",
+      "correct": false,
+      "format_valid": false,
+      "error": null
+    },
+    {
+      "scenario_id": "example-3",
+      "question_id": "3",
+      "prediction": "",
+      "ground_truth": "Beta-Axis-02;GE1/0/6;shutdown",
+      "correct": false,
+      "format_valid": false,
+      "error": null
+    }
+  ]
+}
